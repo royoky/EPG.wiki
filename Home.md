@@ -17,7 +17,7 @@ for each program :
 * action : play
 * _suggestions if favorite_
 
-on focus : 
+# on focus : 
 * year of production
 * director
 * category
