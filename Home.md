@@ -5,7 +5,7 @@ Welcome to the EPG wiki!
 * time slot / day / soon : shows programs by time of diffusion
 * categories : shows programs by categories
 * channel : shows programs available for a chosen channel
-*_favorites_ 
+* _favorites_ 
 
 # Main View / program list
 horizontal or vertical depending on the chosen menu
@@ -15,7 +15,7 @@ for each program :
 * length left if started
 * picture
 * action : play
-*_suggestions if favorite_
+* _suggestions if favorite_
 
 on focus : 
 * year of production
@@ -23,7 +23,7 @@ on focus :
 * category
 * summary
 * action : play
-*_video sample_
+* _video sample_
 
 
 
