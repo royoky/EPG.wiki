@@ -12,6 +12,7 @@
 header of the thumbnail
 ### image
 image of the program
+size of the img is fixed for a 1280x720 screen
 default image if image of the program not available
 contain a small image of channel logo in the right bottom corner
 Can show an incrustation of a "play image"
