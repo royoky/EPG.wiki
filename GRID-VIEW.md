@@ -1,4 +1,4 @@
-#GRID
+# GRID
 time stamps : display time for the time row
 timerow : includes thumbnails componant for all starting during the hour
 
