@@ -8,6 +8,7 @@
 
 * If program is available (replay):
 # Play
+# Record
 # Bookmark
 * If program is available and already started:
 # Play
