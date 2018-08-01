@@ -1,6 +1,6 @@
 # Thumbnail
 
-## # <section>Thumbnails</section>
+## # Thumbnails = section
 * On Focus : change the display (background color, border or animation) -> to be defined
 * RC_OK : action/function -> open DETAIL_PROGRAM_VIEW
 * RC_PLAY: action not available if the program is in the futur else open read program and quit EPG
