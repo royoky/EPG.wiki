@@ -18,6 +18,6 @@ Can show an incrustation of a "play image"
 ### Time zone
 Time zone -> action to catch current time
 Switched mode base on the return of the function
-Display  - Hour (or day) if program is not started yet
-         - progress bar  if program is still on live -> calcul remaining time for the program
-         - time left for replay if program is finished -> calcul time (7 days - end of programm)
+Display  * Hour (or day) if program is not started yet
+         * progress bar  if program is still on live -> calcul remaining time for the program
+         * time left for replay if program is finished -> calcul time (7 days - end of programm)
