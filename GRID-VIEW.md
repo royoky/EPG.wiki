@@ -1,5 +1,5 @@
 # GRID
-time stamps : display time for the time row
+# # # time stamps : display time for the time row
 timerow : includes thumbnails componant for all starting during the hour
 
 default focus : first thumbnail on first timerow
