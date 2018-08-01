@@ -6,5 +6,18 @@
 (3) Channel
 (4) Progress bar (if program is live)
 
-* If the program is available for playing (replay):
+* If program is available (replay):
+    Play
+    Bookmark
+* If program is available and already started:
+    Play
+    Start Over
+    Record
+    Bookmark
+* If program has not yet been broadcasted:
+    Record
+    Bookmark
+
+future improvements:
+Favorites
 
