@@ -11,6 +11,7 @@
 * bookmarked (if !null)
 
 use L-ARROW et R-ARROW to navigate
+if UP ARROW or DOWN ARROW => nothing happens
 ### on focus : 
 * change CSS ex : bordure or bg
 * pass param to change grid
