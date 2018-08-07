@@ -1,6 +1,6 @@
-# Thumbnail
+# Card
 
-## # Thumbnails = section
+## # Card = section
 * On Focus : change the display (background color, border or animation) -> to be defined
 * RC_OK : action/function -> open DETAIL_PROGRAM_VIEW
 * RC_PLAY: action not available if the program is in the futur else open read program and quit EPG
@@ -9,7 +9,7 @@
 ## # In section
 
 ### Title
-header of the thumbnail
+header of the card
 ### image
 * image of the program
 * size of the img is fixed for a 1280x720 screen
