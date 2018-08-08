@@ -25,5 +25,6 @@ for each program :
 * action : play
 * _video sample_
 
+Global view resolution : 1280 x 720
 
 
